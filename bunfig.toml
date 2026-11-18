@@ -6,5 +6,6 @@ globconcurrentTestGlob = "tests/**"
 
 [fmt]
 jsdoc = true
+arrowParens = "avoid"
 sortPackageJson = true
 ignorePatterns = ["*.md"]

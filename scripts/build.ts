@@ -11,17 +11,17 @@ await Promise.all([
 function getMethodNames(): string[] {
   const scan = new Bun.Glob("src/lib/*.ts").scanSync();
   return Array.from(scan).map(
-    (fileName) => fileName.match(/[^\\/]+(?=\.ts$)/)![0],
+    fileName => fileName.match(/[^\\/]+(?=\.ts$)/)![0],
   );
 }
 
 function generateProperIndexDTS(): string {
   const methodNames = getMethodNames();
 
-  const methodsList = methodNames.map((method) => `  ${method},`).join("\n");
+  const methodsList = methodNames.map(method => `  ${method},`).join("\n");
 
   let indexDTS = methodNames
-    .map((method) => `import { ${method} } from "./lib/${method}";`)
+    .map(method => `import { ${method} } from "./lib/${method}";`)
     .join("\n");
 
   indexDTS += `\n\nexport {\n${methodsList}\n};`;
