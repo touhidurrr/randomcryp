@@ -1,6 +1,9 @@
 [run]
 bun = true
 
+[install]
+minimumReleaseAge = "3 days"
+
 [test]
 globconcurrentTestGlob = "tests/**"
 
