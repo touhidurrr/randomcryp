@@ -1,4 +1,4 @@
-# randomcryp
+# randomcryp ![NPM](https://badgen.net/npm/v/randomcryp?icon=npm) ![License](https://badgen.net/npm/license/randomcryp) ![Downloads](https://badgen.net/npm/dt/randomcryp)
 
 A cryptographically secure, feature rich, zero dependency, lightweight and browser friendly random number generator library. Only ~5KB in size.
 Uses [Crypto.getRandomValues()](https://developer.mozilla.org/en-US/docs/Web/API/Crypto/getRandomValues) to get its randomness.
